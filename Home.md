@@ -7,6 +7,7 @@
 שי לוי
 יורי פולנסקי
 
-## Project Stages
+## חזון הפרוייקט
+
 
 ## Project Documents
