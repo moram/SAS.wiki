@@ -1,6 +1,11 @@
 # SAS - Secure And Safe
 ![Project](https://github.com/downloads/jce-il/test/sas%20logo.jpg)
-# Project Vision
+# חברי הצוות
+מור עמדי
+צללפונית יצחק
+איציק רזי
+שי לוי
+יורי פולנסקי
 
 ## Project Stages
 
