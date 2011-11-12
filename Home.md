@@ -31,6 +31,9 @@
 התקשורת של הקבוצה עם גורמים חיצוניים תתבצע באמצעות האתר github.
 
 # שיטת הפיתוח 
+table{border:1px solid black}. 
+{background:#bbb}.|_. MainColumn1 |_. MainColumn2
+|SecondaryColumn1||SecondaryColumn2||SecondaryColumn1|
 
 
 
