@@ -24,12 +24,7 @@
 
 # שיטת הפיתוח 
 table{border:1px solid black}.
-{background:#bbb}.|_. # |_. Site | Logo/Remarks |
-| 0| ננ|ננ |
-| 1| |ננ |
-| 2| | |
-| 3| | |
-| 4| | |
+{background:#bbb}.|_. Week |_. Date |_. Day |_. Project Submission |_. Reading Submission|_. Lecture Topic|_. Lecture3 + Targil (bold done by teams)|
 
 
 # פתרון טכני
