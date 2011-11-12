@@ -25,8 +25,8 @@
 # שיטת הפיתוח 
 table{border:1px solid black}.
 {background:#bbb}.|_. # |_. Site | Logo/Remarks |
-| 0| | |
-| 1| | |
+| 0| ננ|ננ |
+| 1| |ננ |
 | 2| | |
 | 3| | |
 | 4| | |
