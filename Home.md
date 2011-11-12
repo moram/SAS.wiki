@@ -23,8 +23,7 @@
 התקשורת של הקבוצה עם גורמים חיצוניים תתבצע באמצעות האתר github.
 
 # שיטת הפיתוח 
-table{border:1px solid black}.
-{background:#bbb}.|_. Week |_. Date |_. Day |_. Project Submission |_. Reading Submission|_. Lecture Topic|_. Lecture3 + Targil (bold done by teams)|
+
 
 
 # פתרון טכני
