@@ -31,10 +31,7 @@
 התקשורת של הקבוצה עם גורמים חיצוניים תתבצע באמצעות האתר github.
 
 # שיטת הפיתוח 
-table{border:1px solid black}. 
-{background:#bbb}.|_. MainColumn1 |_. MainColumn2|
-|SecondaryColumn1||SecondaryColumn2||SecondaryColumn1|
-
+![Project](https://github.com/downloads/jce-il/test/%D7%A9%D7%99%D7%98%D7%AA%20%D7%94%D7%A4%D7%99%D7%AA%D7%95%D7%97.png)
 
 
 # פתרון טכני
