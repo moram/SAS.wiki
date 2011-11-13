@@ -1,4 +1,5 @@
-`<HTML dir="rtl">`
+<TABLE dir="ltr" >
+
 # Project SAS - Secure And Safe
 ![Project](https://github.com/downloads/jce-il/test/sas%20logo.jpg)
 
