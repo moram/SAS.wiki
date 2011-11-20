@@ -6,6 +6,7 @@
 
 # קישור למסמכי הפרויקט
 [SOW] (https://github.com/downloads/moram/SAS/SOW%20SAS.docx)
+[SRS](https://github.com/downloads/moram/SAS/SRS_1.0%20.doc)
 
 # קהילת הפרויקט
 ## חברי הצוות
