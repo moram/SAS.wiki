@@ -5,21 +5,21 @@
 המערכת תשרת ערך חשוב של הצלת חיי אדם. במצב חרום המערכת תאפשר יצירת קשר ישיר עם זירת האירוע בקלות ויעילות, תנהל את הקשר עם כוחות ההצלה תוך שליחת מיקום מדויק מהמכשיר הסלולארי והפיכתו למיקרופון ומצלמה מזירת האירוע. המערכת מנצלת טכנולוגיה קיימת.
 
 # קישור למסמכי הפרויקט
-[SOW] (https://github.com/downloads/moram/SAS/SOW%20SAS.docx)
+[_**SAS - SOW**_] (https://github.com/downloads/moram/SAS/SOW%20SAS.docx)
 
-[SRS](https://github.com/downloads/moram/SAS/SRS_1.2.doc)
+[_**SAS - SRS**_](https://github.com/downloads/moram/SAS/SRS_1.2.doc)
 
-[תכנית בדיקות] (https://github.com/downloads/moram/SAS/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA%20%D7%91%D7%93%D7%99%D7%A7%D7%95%D7%AA.docx)
+[_**SAS - Test Plan**_] (https://github.com/downloads/moram/SAS/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA%20%D7%91%D7%93%D7%99%D7%A7%D7%95%D7%AA.docx)
 
-[טבלת סיכונים](https://github.com/downloads/moram/SAS/%D7%98%D7%91%D7%9C%D7%AA%20%D7%A1%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%9D.jpg)
+[_**SAS - Risk Table**_](https://github.com/downloads/moram/SAS/%D7%98%D7%91%D7%9C%D7%AA%20%D7%A1%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%9D.jpg)
 
-[טבלת משימות מתוזמנות](https://github.com/downloads/moram/SAS/%D7%98%D7%91%D7%9C%D7%AA%20%D7%9E%D7%A9%D7%99%D7%9E%D7%95%D7%AA%20%D7%9E%D7%AA%D7%95%D7%96%D7%9E%D7%A0%D7%95%D7%AA.jpg)
+[_**SAS - Schedule Mission Table**_](https://github.com/downloads/moram/SAS/%D7%98%D7%91%D7%9C%D7%AA%20%D7%9E%D7%A9%D7%99%D7%9E%D7%95%D7%AA%20%D7%9E%D7%AA%D7%95%D7%96%D7%9E%D7%A0%D7%95%D7%AA.jpg)
 
-[UML Sequence Supplier](https://github.com/downloads/moram/SAS/UML%20Sequence%20Supplier.jpg)
+[_**SAS - UML Sequence Supplier**_](https://github.com/downloads/moram/SAS/UML%20Sequence%20Supplier.jpg)
 
-[UML Sequence Client](https://github.com/downloads/moram/SAS/UML%20Sequence%20Client.jpg)
+[_**UML Sequence Client**_](https://github.com/downloads/moram/SAS/UML%20Sequence%20Client.jpg)
 
-[Class Diagram](https://github.com/downloads/moram/SAS/Class%20Diagram.jpg)
+[_**SAS - Class Diagram**_](https://github.com/downloads/moram/SAS/Class%20Diagram.jpg)
 
 # קהילת הפרויקט
 ## חברי הצוות
