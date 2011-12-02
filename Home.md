@@ -23,8 +23,7 @@
 
 * [_**SAS - Class Diagram**_](https://github.com/downloads/moram/SAS/Class%20Diagram.jpg)
 
-# קהילת הפרויקט
-## Preject Team
+# Project Team
 #
 * Mr. Itzhak Razi
 * Mr. Yuri Polonskiy
