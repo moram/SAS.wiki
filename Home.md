@@ -1,10 +1,10 @@
-# Project SAS - Secure And Safe
+# Project SAS - Secure And Safe 
 ![Project](https://github.com/downloads/jce-il/test/sas%20logo.jpg)
 
 # **SAS Vision** #
 המערכת תשרת ערך חשוב של הצלת חיי אדם. במצב חרום המערכת תאפשר יצירת קשר ישיר עם זירת האירוע בקלות ויעילות, תנהל את הקשר עם כוחות ההצלה תוך שליחת מיקום מדויק מהמכשיר הסלולארי והפיכתו למיקרופון ומצלמה מזירת האירוע. המערכת מנצלת טכנולוגיה קיימת.
 
-# קישור למסמכי הפרויקט
+# קישור למסמכי הפרויקט #
 * [_**SAS - SOW**_] (https://github.com/downloads/moram/SAS/SOW%20SAS.docx)
 
 * [_**SAS - SRS**_](https://github.com/downloads/moram/SAS/SRS_1.2.doc)
