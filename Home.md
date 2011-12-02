@@ -23,9 +23,9 @@
 
 # קהילת הפרויקט
 ## Preject Team
-* MR. Itzhak Razi
-* MR. Yuri Polonskiy
-* MR. Shai Levy
+* Mr. Itzhak Razi
+* Mr. Yuri Polonskiy
+* Mr. Shai Levy
 * Ms. Mor Amedi
 * Ms. Tzlel Yitzhak
 
@@ -103,4 +103,4 @@ Agile
 
 פתרון 3: הגדרת מאפיינים בסיסיים ומאפיינים שיבוצעו כהרחבה כאשר המאפיינים הבסיסיים מהווים פרויקט בסדר גודל אפשרי
 
-# [[קשרי לקוחות]]
+# [[Customer Page]]
