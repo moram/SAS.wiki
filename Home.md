@@ -115,5 +115,4 @@ Agile
 פתרון 3: הגדרת מאפיינים בסיסיים ומאפיינים שיבוצעו כהרחבה כאשר המאפיינים הבסיסיים מהווים פרויקט בסדר גודל אפשרי
 
 ## SAS - Customers Page
-#
-• "Customers Page": https://github.com/moram/SAS/wiki/Customers-page 
+• [Customers page](https://github.com/moram/SAS/wiki/Customers-page )
