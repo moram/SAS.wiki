@@ -3,7 +3,13 @@ Welcome to _SAS wiki page_!
 ![Project](https://github.com/downloads/jce-il/test/sas%20logo.jpg)
 
 # **SAS Vision** 
-#
+Human Life - This is our main purpose.
+In Emergency event the most important and complicated thing is connect the emergency forces and give information include location.
+The SAS manage the first relevant communication:
+* Locate the location through GPS/Network
+* Send the location through SMS
+No need to install any further hardware but use the existing smartphone.
+ 
 המערכת תשרת ערך חשוב של הצלת חיי אדם. במצב חרום המערכת תאפשר יצירת קשר ישיר עם זירת האירוע בקלות ויעילות, תנהל את הקשר עם כוחות ההצלה תוך שליחת מיקום מדויק מהמכשיר הסלולארי והפיכתו למיקרופון ומצלמה מזירת האירוע. המערכת מנצלת טכנולוגיה קיימת.
 
 # SAS - Documents Project 
