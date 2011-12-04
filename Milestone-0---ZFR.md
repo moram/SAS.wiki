@@ -1,4 +1,9 @@
 ## Goal
+Alignment between group members about the product architecture and planning steps for implementation:
+
+Set up a task list by priority and time execution, and uploading the initial infrastructure code - Includes code to examine main risk from the previous stage .
+
+First milestone setting: Tasks for the main scenario for the realization of the product, and division of labor among group members.
 
 ## [Product Backlog] (https://github.com/moram/SAS/wiki/product--backlog)
 
