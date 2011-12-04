@@ -1,6 +1,6 @@
 ## Goal
 
-## [Product Backlog] (https://github.com/moram/SAS/issues?milestone=&page=1&state=open)
+## [Product Backlog] (https://github.com/moram/SAS/wiki/product--backlog)
 
 ## diagrams that describe the product architecture
 1. [Deployment diagram](https://github.com/downloads/moram/SAS/deployment_diagram.JPG)
