@@ -1,5 +1,5 @@
 |_.**Num Cap**|_.**Capacity**|_.**Milestone**|_.**Priority**|_.**Attribute**|
-|1|"decode and upload infrastructure code":https://github.com/moram/SAS/issues/14|MS0|high|Itzhak Razi|
+|1|"decode and upload infrastructure code":https://github.com/moram/SAS/issues/14|MS0|high|DONE|
 |2|"meeting with the customer":https://github.com/moram/SAS/issues/12|MS0|meduim|DONE|
 |3|"build client GUI":https://github.com/moram/SAS/issues/3|MS0|low|DONE|
 |4|"send sms with manual coordination":https://github.com/moram/SAS/issues/13|MS1|high|Itzhak Razi|
