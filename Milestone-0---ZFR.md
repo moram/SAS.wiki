@@ -14,7 +14,7 @@ Main use-case
 הגשת עדכון רשימת משימות לפי הערות לקוח
 
 
-## [Open Issues] (https://github.com/moram/SAS/issues?milestone=&page=1&state=open)
+## [Product Backlog] (https://github.com/moram/SAS/issues?milestone=&page=1&state=open)
 
 ## Closed Issues
 
