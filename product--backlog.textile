@@ -1,4 +1,4 @@
-|_.**Num Cap**|_.**Capacity**|_.**End period**|_.**Priority**|_.**Issue's num**|_.**Attribute**|
+|_.**Num Cap**|_.**Capacity**|_.**Milestone**|_.**Priority**|_.**Issue's num**|_.**Attribute**|
 |1||||||
 |2||||||
 |3||||||
