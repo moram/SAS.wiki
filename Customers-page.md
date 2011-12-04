@@ -12,4 +12,4 @@
 
 * [SDS Customer Survey, Date: 29/11/11](https://github.com/downloads/moram/SAS/SDS_Survey_for_SAS_Company_by_guy_levi.pdf)
 
-* [first customer surey](https://github.com/downloads/moram/SAS/first_SDS_Survey.docx)
+* [First customer surey](https://github.com/downloads/moram/SAS/first_SDS_Survey.docx)
