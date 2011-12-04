@@ -7,9 +7,9 @@
 |6|"get location from gps":https://github.com/moram/SAS/issues/2|MS1|critical|Shai Levy|
 |7|"get coordinate from network":https://github.com/moram/SAS/issues/8|MS2|low|Mor Amedi|
 |8|"show the location on local device":https://github.com/moram/SAS/issues/5|MS2|high|Tzlel Yitzhak|
-|9|||||
-|10|||||
-|11|||||
+|9|"option to add access to contact list":https://github.com/moram/SAS/issues/9|MS3|low|Mor Amedi|
+|10|"parse the coordinations from the client sms":https://github.com/moram/SAS/issues/7|MS3|high|Tzlel Yitzhak|
+|11|"send the coordinations to the server":https://github.com/moram/SAS/issues/6|MS3|high|Itzhak Razi|
 |12|||||
 
 
