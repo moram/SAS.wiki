@@ -16,6 +16,8 @@ Main use-case
 
 ## [Product Backlog] (https://github.com/moram/SAS/issues?milestone=&page=1&state=open)
 
-## Closed Issues
+## diagrams that describe the product architecture
+1. [Deployment diagram](https://github.com/downloads/moram/SAS/deployment_diagram.JPG)
+2. [Class diagram](https://github.com/downloads/moram/SAS/Class%20Diagram.jpg)
 
 ## Meetings
