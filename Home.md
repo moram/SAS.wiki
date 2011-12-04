@@ -14,7 +14,7 @@ No need to install any further hardware but use the existing smartphone.
 
 # SAS - Project Stages
 * [_**MS0 - ZFR**_] (https://github.com/moram/SAS/wiki/Milestone-0---ZFR)
-* [_**MS1**_] 
+* [_**MS1**_] ()
 
 
 # SAS - Documents Project 
