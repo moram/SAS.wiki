@@ -8,7 +8,7 @@ First milestone setting: Tasks for the main scenario for the realization of the 
 ## [Product Backlog] (https://github.com/moram/SAS/wiki/product--backlog)
 
 ## diagrams that describe the product architecture
-1. [Deployment diagram](https://github.com/downloads/moram/SAS/deployment_diagram.JPG)
+1. [Deployment diagram](https://github.com/downloads/moram/SAS/deployment%20diagram.JPG)
 2. [Class diagram](https://github.com/downloads/moram/SAS/Class%20Diagram.jpg)
 
 ## [infrastructure code, and examining the initial risk was already done](https://github.com/moram/SAS)
