@@ -15,6 +15,6 @@ First milestone setting: Tasks for the main scenario for the realization of the 
 
 ## Product Documentation link
 1. [Readme file](https://github.com/moram/SAS/blob/master/README)
-2. Developer's Guide team
-3. User Guide
+2. [Developer's Guide team] (https://github.com/downloads/moram/SAS/Develop_Documantation_for_SAS.docx)
+3. [User Guide] (https://github.com/downloads/moram/SAS/User_Documantation_for_SAS.docx)
 4. [ZFR Survey](https://github.com/downloads/moram/SAS/ZFR_Survey_for_SAS_Company.docx)
