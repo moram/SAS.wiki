@@ -87,38 +87,40 @@ Agile
 # תכנון והערכה ראשוניים
 ![Project](https://github.com/downloads/jce-il/test/%D7%AA%D7%A8%D7%A9%D7%99%D7%9D%20%D7%AA%D7%9B%D7%A0%D7%95%D7%9F%20%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99.png)
 
-שלבים עיקריים בביצוע הפרויקט:
+Main steps in project execution:
 
-•	החלטה על פרויקט נבחר, נתינת שם לפרויקט וכתיבת הצעה
+•    Decide about prefer project, give a name and write the offer.
 
-•	החלטה על תהליך פיתוח נבחר בצוות
+•    Decide about prefer develope process in the team.
 
-•	הגדרת מאפיינים בסיסיים ומאפיינים נוספים כהרחבה
+•    Define base classes and extra classes.
 
-•	הגדרת ארכיטקטורה למערכת
+•    Define Architecture for the system.  
 
-•	הגדרת מודולים נפרדים בקוד המערכת
+•    Define seperate modules in the code.
 
-•	חלוקת משימות קידוד בין חברי הצוות כמודולים נפרדים
+•    Devide the mission based on the modules to the team members.
 
-•	שיתוף פעולה בין חברי הקבוצה באופן הקידוד והאינטגרציה בין המודולים
+•    Cooperate in the integration and coding between the modules.  
 
-•	ביצוע אינטגרציה בין המודולים ליצירת מערכת יחידה
+•    Execution the modules after the integration and build the system.
 
-•	בדיקת המערכת והתקנה על מספר מכשירים
+•    Test the system and install on different devices.
 
-# ניהול סיכונים
-סיכון 1: כתיבת מערכת בסביבה לא מוכרת
+# Risk Management
 
-פתרון 1: התחלת קידוד מוקדם ככל האפשר
+Risk 1: Write in unknown environment.
 
-סיכון 2: מימוש שליטה מרחוק,והפעלת רכיבי חומרה במכשיר אחר ללא ניסיון קודם
+Solution 1: Start coding ASAP.
 
-פתרון 2: בחינת אפשרויות אלו כשלב ראשון בקידוד,טרם כתיבת המימוש המדויק לפי הנדרש במערכת
+Risk 2: Implement remote control, enable HW devices without previous experience.
 
-סיכון 3: אי עמידה בזמנים שהוקצו במסגרת הפרויקט הודות לסדר גודל לא מתאים
+Solution 2: Check the coding as first step, before writing the specific imlement as require in the system. 
 
-פתרון 3: הגדרת מאפיינים בסיסיים ומאפיינים שיבוצעו כהרחבה כאשר המאפיינים הבסיסיים מהווים פרויקט בסדר גודל אפשרי
+Risk 3: Missed the time allocation of the course because project too big.
+
+Solution 3: Define base classes and extra classes that will implement in the project based on the available time.
+
 
 ## SAS - Customers Page
 • [Customers page](https://github.com/moram/SAS/wiki/Customers-page )
