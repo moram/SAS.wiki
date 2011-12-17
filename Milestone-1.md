@@ -5,3 +5,6 @@ implementation of the main use case - client side,and testing for this unit
 
 # Bugs
 * count =0
+
+#Meetings
+[דו"ח איטרציה 1](https://github.com/downloads/moram/SAS/%D7%93%D7%95%D7%97%20%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%20MS1.docx)
