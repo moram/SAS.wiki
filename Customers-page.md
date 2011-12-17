@@ -16,14 +16,11 @@
 
 * [ZFR Survey](https://github.com/downloads/moram/SAS/ZFR_Survey_for_SAS_Company.docx)
 
-## סיכון עיקרי
+## Main Risk
+The main risk is the ability to obtain location coordinates from the GPS device.
 
-הסיכון העיקרי שלו הוא בעיה ביכולת קבלת קורדינטות מרכיב הג'יפיאס
+The actions to reduce the risk:
+1. Looking for relevant directorys to connect the relevant HW.
+2. In the step of the project will focus for solution.
+3. Consider another alternative to obtain location from another device for example network.
 
-פעולות שנעשו כדי למזער את הסיכון:
-
-1. חיפוש הספריות הרלוונטיות לתקשר עם הרכיב
-
-2. כבר בשלב הראשון של הפיתוח נמקד את מאמצני בעבודה על הנושא הזה
-
-3. מחשבה על אלטרנטיבות לאות מרכיב הג'יפיאס כמו למשל קבלת קורדינטות מרשת האינטרנט
