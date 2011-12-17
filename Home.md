@@ -12,8 +12,6 @@ The SAS manage the first relevant communication:
 * _**Send the location through SMS**_
 
 No need to install any further hardware but use the existing smartphone.
- 
-המערכת תשרת ערך חשוב של הצלת חיי אדם. במצב חרום המערכת תאפשר יצירת קשר ישיר עם זירת האירוע בקלות ויעילות, תנהל את הקשר עם כוחות ההצלה תוך שליחת מיקום מדויק מהמכשיר הסלולארי והפיכתו למיקרופון ומצלמה מזירת האירוע. המערכת מנצלת טכנולוגיה קיימת.
 
 # SAS - Project Stages
 * [_**MS0 - ZFR**_] (https://github.com/moram/SAS/wiki/Milestone-0---ZFR)
