@@ -6,7 +6,9 @@ Welcome to _SAS wiki page_!
 **Human Life** - This is our main purpose.
 In Emergency event the most important and complicated thing is connect the emergency forces and give information include location.
 The SAS manage the first relevant communication:
+
 * _**Locate the location through GPS/Network**_
+
 * _**Send the location through SMS**_
 No need to install any further hardware but use the existing smartphone.
  
