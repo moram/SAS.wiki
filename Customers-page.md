@@ -20,7 +20,10 @@
 The main risk is the ability to obtain location coordinates from the GPS device.
 
 The actions to reduce the risk:
+
 1. Looking for relevant directorys to connect the relevant HW.
+
 2. In the step of the project will focus for solution.
+
 3. Consider another alternative to obtain location from another device for example network.
 
