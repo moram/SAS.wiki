@@ -75,14 +75,11 @@ Agile
 לסיכום,בגלל ש Agile כוללת מענה למאפיינים רבים של הפרויקט שלנו - הוא האפשרות בה בחרנו.
 
 # SAS - Technical Solution
-המוצר יפותח בצוות בהתאמה למערכת ההפעלה אנדרואיד בעזרת כלי הפיתוח המיועד לכך, ה - SDK
+The application will develope by the team with compatible to Android OS and suit tools.
 
-כמו כן, יעשה שימוש ב-ג&#39;יפיאס, מצלמה ומיקרופון.
+The application uses the GPS, Camera and Microphone.
 
-המערכת תשתמש במשאבים אלו באמצעות API נתונים
-
-יתכן ותתגלה בעיה עם גישה למשאבים הנ&quot;ל במכשיר אחר בעזרת שליטה מרחוק. לכן, בחינת אפשרות זו תעשה בשלב הראשון של קידוד הפרויקט.
-
+First coding be with attantion on remote control on the remove device.
 
 # תכנון והערכה ראשוניים
 ![Project](https://github.com/downloads/jce-il/test/%D7%AA%D7%A8%D7%A9%D7%99%D7%9D%20%D7%AA%D7%9B%D7%A0%D7%95%D7%9F%20%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99.png)
