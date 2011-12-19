@@ -30,6 +30,8 @@ No need to install any further hardware but use the existing smartphone.
 
 * [_**SAS - Schedule Mission Table**_](https://github.com/downloads/moram/SAS/%D7%98%D7%91%D7%9C%D7%AA%20%D7%9E%D7%A9%D7%99%D7%9E%D7%95%D7%AA%20%D7%9E%D7%AA%D7%95%D7%96%D7%9E%D7%A0%D7%95%D7%AA.jpg)
 
+* [_**Deployment diagram**_](https://github.com/downloads/moram/SAS/deployment%20diagram.JPG)
+
 * [_**SAS - UML Sequence Supplier**_](https://github.com/downloads/moram/SAS/UML%20Sequence%20Supplier.jpg)
 
 * [_**UML Sequence Client**_](https://github.com/downloads/moram/SAS/UML%20Sequence%20Client.jpg)
