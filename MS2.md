@@ -1,6 +1,6 @@
 #MS2
 # Goal
-
+Completed the development of server-side main scenario and completing the integration between the two parts of the main scenario (server - client)
 
 # [current issues] (https://github.com/moram/SAS/issues?sort=updated&direction=desc&state=open&page=1&milestone=2)
 
