@@ -16,7 +16,7 @@
 
 * [ZFR Survey](https://github.com/downloads/moram/SAS/ZFR_Survey_for_SAS_Company.docx)
 
-* [סיכום ישיבת תכנון](https://github.com/downloads/moram/SAS/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%99%D7%A9%D7%99%D7%91%D7%AA%20%D7%AA%D7%9B%D7%A0%D7%95%D7%9F.docx)
+* [Planning meeting summary](https://github.com/downloads/moram/SAS/%D7%A1%D7%99%D7%9B%D7%95%D7%9D%20%D7%99%D7%A9%D7%99%D7%91%D7%AA%20%D7%AA%D7%9B%D7%A0%D7%95%D7%9F.docx)
 
 ## Main Risk
 The main risk is the ability to obtain location coordinates from the GPS device.
