@@ -17,6 +17,7 @@ No need to install any further hardware but use the existing smartphone.
 * [_**MS0 - ZFR**_] (https://github.com/moram/SAS/wiki/Milestone-0---ZFR)
 * [_**MS1**_] (https://github.com/moram/SAS/wiki/Milestone-1)
 * [_**MS2**_](https://github.com/moram/SAS/wiki/MS2)
+* [_**MS3**_](https://github.com/moram/SAS/wiki/MS3)
 
 
 # SAS - Documents Project 
