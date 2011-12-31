@@ -1,1 +1,2 @@
-# Hello
+# goal
+Create a perfect intermediate version, which includes installation interface, the main scenario system, and high usability for the user - a bonus add-ons will become the next stage of development.
