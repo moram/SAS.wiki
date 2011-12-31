@@ -1,6 +1,6 @@
 # SAS - Secure And Safe 
 Welcome to _SAS wiki page_!
-![Project](https://github.com/downloads/jce-il/test/sas%20logo.jpg)
+![Project](http://cloud.github.com/downloads/moram/SAS/Logo_final.jpg)
 
 # **SAS Vision** 
 **Human Life** - This is our main purpose.
