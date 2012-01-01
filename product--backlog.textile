@@ -5,8 +5,8 @@
 |4|"send sms with manual coordination":https://github.com/moram/SAS/issues/13|MS1|high|DONE|
 |5|"build server GUI":https://github.com/moram/SAS/issues/4|MS1|low|DONE|
 |6|"get location from gps":https://github.com/moram/SAS/issues/2|MS1|critical|DONE|
-|7|"get coordinate from network":https://github.com/moram/SAS/issues/8|MS2|low|Mor Amedi|
-|8|"show the location on local device":https://github.com/moram/SAS/issues/5|MS2|high|Tzlel Yitzhak|
+|7|"get coordinate from network":https://github.com/moram/SAS/issues/8|MS2|low|DONE|
+|8|"show the location on local device":https://github.com/moram/SAS/issues/5|MS2|high|DONE|
 |9|"option to add access to contact list":https://github.com/moram/SAS/issues/9|MS3|low|Mor Amedi|
 |10|"parse the coordinations from the client sms":https://github.com/moram/SAS/issues/7|MS3|high|Tzlel Yitzhak|
 |11|"send the coordinations to the server":https://github.com/moram/SAS/issues/6|MS3|high|Itzhak Razi|
