@@ -26,7 +26,7 @@ No need to install any further hardware but use the existing smartphone.
 #  
 * [_**SAS - SOW**_] (https://github.com/downloads/moram/SAS/SOW%20SAS.docx)
 
-* [_**SAS - SRS**_](https://github.com/downloads/moram/SAS/SRS_1.2.doc)
+* [_**SAS - SRS**_](https://github.com/downloads/moram/SAS/SRS_1.3.doc)
 
 * [_**SAS - Test Plan**_] (https://github.com/downloads/moram/SAS/%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA%20%D7%91%D7%93%D7%99%D7%A7%D7%95%D7%AA.docx)
 
