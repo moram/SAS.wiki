@@ -13,7 +13,7 @@ Beta version of the product.
 #Meetings
 * [_**MS3 Iteration Report**_](https://github.com/downloads/moram/SAS/%D7%93%D7%95%D7%97%20%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%20MS3.docx)
 * [Planning meeting summary](https://github.com/downloads/moram/SAS/סיכום%20ישיבת%20תכנון%20MS4.doc)
-* [Code improvements surveט](https://github.com/downloads/moram/SAS/סיכום%20ישיבת%20תכנון%20MS4.doc)
+* [Code improvements survey](https://github.com/downloads/moram/SAS/סקר%20שיפורי%20קוד.docx)
 
 
 #[Usability fix report](https://github.com/downloads/moram/SAS/Usability%20fix%20report.docx)
