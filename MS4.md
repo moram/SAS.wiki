@@ -19,6 +19,8 @@ Beta version of the product.
 * [_**MS3 Iteration Report**_](https://github.com/downloads/moram/SAS/%D7%93%D7%95%D7%97%20%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%20MS3.docx)
 * [_**Planning meeting summary**_](https://github.com/downloads/moram/SAS/סיכום%20ישיבת%20תכנון%20MS4.doc)
 * [_**Code improvements survey**_](https://github.com/downloads/moram/SAS/סקר%20שיפורי%20קוד.docx)
+* [_**SAS Release Report**_](https://github.com/downloads/moram/SAS/דוח%20סיכום%20פרויקט%202.docx)
+
 
 # Presentation
 * [_**MS3 Application Screen Presentation**_](https://github.com/downloads/moram/SAS/MS3%20Application%20Screen.pptx)
