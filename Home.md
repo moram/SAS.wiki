@@ -128,6 +128,9 @@ Solution 3: Define base classes and extra classes that will implement in the pro
 ## SAS - Customers Page
 • [Customers page](https://github.com/moram/SAS/wiki/Customers-page )
 
+## Code Deployment
+• [Code Deployment page](https://github.com/moram/SAS/wiki/_new?wiki[name]=Code%20Deployment)
+
 ## SAS - Code Links
 
 * [_**SAS_Client**_](https://github.com/itzhak-razi/SAS_Client)
