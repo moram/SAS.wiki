@@ -130,14 +130,14 @@ Solution 3: Define base classes and extra classes that will implement in the pro
 
 ## SAS - Code Links
 
-* [_**SAS_Client**_] [SAS_Client](https://github.com/itzhak-razi/SAS_Client)
+* [_**SAS_Client**_](https://github.com/itzhak-razi/SAS_Client)
 
 * [_**SAS_Server**_](https://github.com/itzhak-razi/SAS_Server )
 
 * [_**Unit Test**_](https://github.com/itzhak-razi/Unit-Test)
 
-## SAS - Reporting List
-*
+## SAS - Reporting List - Summary
+* [_**Reporting Summary by 29.01.2012**_]
 
 ## SAS - Man Pages
 * [_**SAS_Server**_]
