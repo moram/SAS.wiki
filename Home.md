@@ -141,4 +141,4 @@ Solution 3: Define base classes and extra classes that will implement in the pro
 
 ## SAS - Man Pages
 * [_**SAS_Server**_]
-* [_**SAS_Client**_]
+* [_**SAS_Client**_](https://github.com/downloads/moram/SAS/SAS_Client%20man%20page.txt)
