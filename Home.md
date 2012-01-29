@@ -152,4 +152,4 @@ Solution 3: Define base classes and extra classes that will implement in the pro
 * [_**SAS_Client Summary**_](https://github.com/downloads/moram/SAS/Jenkins%20SAS_Client.jpg)
 
 ## SAS Final Presentaion
-* [_**From 29.01.2012**_]()
+* [_**From 29.01.2012**_](https://github.com/downloads/moram/SAS/Final%20Presentation.pptx)
