@@ -129,7 +129,7 @@ Solution 3: Define base classes and extra classes that will implement in the pro
 • [Customers page](https://github.com/moram/SAS/wiki/Customers-page )
 
 ## Code Deployment
-• [Code Deployment page](https://github.com/moram/SAS/wiki/_new?wiki[name]=Code%20Deployment)
+• [Code Deployment page](https://github.com/moram/SAS/wiki/Code-Deployment)
 
 
 ## Jenkins Server
