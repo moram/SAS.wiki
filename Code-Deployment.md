@@ -6,6 +6,10 @@
 
 * [_**Unit Test**_](https://github.com/itzhak-razi/Unit-Test)
 
+# Binary Code (.apk)
+* [_**SAS_Client**_](https://github.com/moram/SAS/SAS_Client_0.5.apk/qr_code)
+* [_**SAS_Server**_](https://github.com/moram/SAS/SAS_Server_0.3.apk/qr_code)
+
 ## SAS - Reporting List - Summary
 * [_**Reporting Summary by 29.01.2012**_](https://github.com/downloads/moram/SAS/Reporting%20List.txt)
 
