@@ -6,7 +6,7 @@ The first product release version, which includes: Installation instructions and
 # Bugs
 * count =0
 
-* [_**Project Summary Report**_](https://github.com/downloads/moram/SAS/דוח%20סיכום%20פרויקט%202.docx)
+# [Project Summary Report](https://github.com/downloads/moram/SAS/דוח%20סיכום%20פרויקט%202.docx)
 
 ## Jenkins Server
 * [_**All Project Summary**_](https://github.com/downloads/moram/SAS/Jenkins%20all%20projects.jpg)
