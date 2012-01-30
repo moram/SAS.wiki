@@ -1,7 +1,5 @@
 # goal
-Beta version of the product.
- Version as "beta" is supposed to present the main functional ready, when the main parts have been combined. In particular, can do major operations beginning on the client, come to serve and return to the customer.
-
+The first product release version, which includes: Installation instructions and manual, license and documentation.
 
 # [current issues](https://github.com/moram/SAS/issues?sort=updated&direction=desc&state=closed&page=1&milestone=5)
 
