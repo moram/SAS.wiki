@@ -1,5 +1,5 @@
 |_.**Num Cap**|_.**Capacity**|_.**Milestone**|_.**Priority**|_.**Attribute**|
-|1|"mission + issues reference"|MS0|high|NOT DONE|
+|1|mission + issues reference|MS0|high|NOT DONE|
 |2|"":https://github.com/moram/SAS/issues/12|MS0|meduim|NOT DONE|
 |3|"build GUI":https://github.com/moram/SAS/issues/3|MS0|low|NOT DONE|
 |4|"send sms with manual coordination":https://github.com/moram/SAS/issues/13|MS1|high|NOT DONE|
